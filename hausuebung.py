@@ -1,0 +1,1 @@
+print("Dieses Repository ist meine Hausübung")
